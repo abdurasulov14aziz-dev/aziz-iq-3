@@ -1,4 +1,4 @@
-const CACHE_NAME = "iq-master-v4";
+const CACHE_NAME = "iq-master-v5";
 
 const ASSETS = [
   "./",
