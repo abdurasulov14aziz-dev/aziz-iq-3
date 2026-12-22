@@ -1,0 +1,23 @@
+{
+  "name": "IQ MASTER 3.0",
+  "short_name": "IQ MASTER",
+  "description": "Learn • Improve • Win — Created by Aziz",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
