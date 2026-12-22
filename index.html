@@ -1,6 +1,8 @@
 <!doctype html>
 <html lang="uz">
 <head>
+<link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#080808">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#101629">
@@ -176,6 +178,14 @@ if('serviceWorker' in navigator && location.protocol.startsWith('http')){window.
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
+}
+</script>
+  <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .catch(error => console.error("Service worker registration failed:", error));
+  });
 }
 </script>
 </body>
